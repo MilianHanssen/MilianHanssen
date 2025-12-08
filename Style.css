@@ -36,3 +36,5 @@ body {
 .card-hover:hover {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
 }
+
+/* Utility classes */
